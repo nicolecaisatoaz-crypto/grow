@@ -1,0 +1,6 @@
+{
+  "name": "OLIVA - Gestión Comercial",
+  "description": "Aplicación web de gestión comercial, inventario, ventas, notas de venta y analítica para negocios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
